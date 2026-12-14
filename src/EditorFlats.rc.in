@@ -1,0 +1,24 @@
+#include <windows.h>
+#include "EditorFlatsResource.h"
+
+ID_FLATS_RENDERER_OE1 RCDATA "@flats_patcher_dir@/renderer/OE1/OeTexturedFlats.class"
+ID_FLATS_RENDERER_OE2 RCDATA "@flats_patcher_dir@/renderer/OE2/OeTexturedFlats.class"
+
+ID_FLATS_DIALOG DIALOGEX 0, 0, 365, 156
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Textured floors and ceilings"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Orcs & Elves J2ME archive (.jar)", -1, 10, 9, 320, 12
+    EDITTEXT ID_FLATS_JAR, 10, 22, 283, 14, ES_AUTOHSCROLL
+    PUSHBUTTON "Browse...", ID_FLATS_BROWSE_JAR, 299, 22, 55, 14
+    LTEXT "BREW archive from the same game (.bar)", -1, 10, 44, 320, 12
+    EDITTEXT ID_FLATS_BAR, 10, 57, 283, 14, ES_AUTOHSCROLL
+    PUSHBUTTON "Browse...", ID_FLATS_BROWSE_BAR, 299, 57, 55, 14
+    LTEXT "Original JAD (optional)", -1, 10, 79, 320, 12
+    EDITTEXT ID_FLATS_JAD, 10, 92, 283, 14, ES_AUTOHSCROLL
+    PUSHBUTTON "Browse...", ID_FLATS_BROWSE_JAD, 299, 92, 55, 14
+    LTEXT "Textures, palettes and map layouts are extracted from the BAR.", -1, 10, 114, 310, 12
+    DEFPUSHBUTTON "Create JAR and JAD...", IDOK, 208, 132, 92, 14
+    PUSHBUTTON "Cancel", IDCANCEL, 307, 132, 47, 14
+END

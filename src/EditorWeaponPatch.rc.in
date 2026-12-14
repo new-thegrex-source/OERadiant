@@ -1,0 +1,4 @@
+#include <windows.h>
+#include "EditorWeaponsResource.h"
+
+ID_WEAPON_RUNTIME_DELTA RCDATA "@OE_WEAPON_PATCH@"

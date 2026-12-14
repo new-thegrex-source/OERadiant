@@ -1,0 +1,4 @@
+#include <windows.h>
+#include "EditorResource.h"
+
+ID_J2ME_WALL_HELPER RCDATA "@OE_EXTENDED_WALL_HELPER@"
